@@ -37,7 +37,8 @@ dependencies:
   workmanager: ^0.9.0+3
   shared_preferences: ^2.5.4
   intl:
-
+  flutter_background_service: ^5.1.0
+  flutter_local_notifications: ^20.0.0
 
 dev_dependencies:
   flutter_test:
